@@ -1,0 +1,13 @@
+version: 1
+hard_gate:
+  severity: [CRITICAL, HIGH]
+  action: fail
+soft_gate:
+  severity: [MEDIUM, LOW]
+  action: warn
+  report: trivy-soft-report.txt
+exceptions:
+  - cve: CVE-2020-8203
+    reason: Example exception for this assignment
+    action: ignore
+    expires: 2027-01-21
