@@ -1,0 +1,9 @@
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "class-demo-secret"
+description = "Detect classroom demonstration secrets"
+regex = '''FAKE_SECRET_FOR_CLASS_DEMO_[A-Z0-9]{16}'''
+tags = ["demo", "secret"]
